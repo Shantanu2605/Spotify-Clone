@@ -1,0 +1,52 @@
+<!-- save as play.svg -->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="120" viewBox="0 0 100 100"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Play</title>
+  <desc id="desc">Circular play button with green background and white triangle icon</desc>
+
+  <defs>
+    <!-- subtle drop shadow -->
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dx="0" dy="2" result="off"/>
+      <feGaussianBlur in="off" stdDeviation="2" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0.25" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" mode="normal"/>
+    </filter>
+
+    <!-- customizable colors via CSS variables -->
+    <style type="text/css"><![CDATA[
+      :root {
+        --bg: #e92a0cff; /* button background */
+        --fg: #ffffff; /* play triangle color */
+      }
+    ]]></style>
+  </defs>
+<!-- #0ce91eff; -->
+  <!-- circular background -->
+  <g filter="url(#shadow)">
+    <circle cx="50" cy="50" r="44"
+            fill="var(--bg)"
+            stroke="rgba(0,0,0,0.06)"
+            stroke-width="2"/>
+  </g>
+
+  <!-- thin outer ring for crisp edge -->
+  <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(0,0,0,0.05)" stroke-width="1"/>
+
+  <!-- play triangle (centered) -->
+  <polygon points="42,35 42,65 70,50"
+           fill="#fff"
+           stroke="rgba(0,0,0,0.03)"
+           stroke-width="0.5"/>
+
+  <!-- focus ring (hidden by default; useful if you show on :focus via CSS) -->
+  <circle class="focus-ring" cx="50" cy="50" r="48" fill="none" stroke="rgba(255,255,255,0.0)" stroke-width="3"/>
+
+  <!-- Optional: small aria-hidden decorative element -->
+  <rect x="0" y="0" width="0" height="0" fill="none" aria-hidden="true"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="48" height="48" viewBox="0 0 100 100"
+     role="img" aria-labelledby="title">
+  <title id="title">Menu</title>
+
+  <!-- Top bar -->
+  <rect x="25" y="32" width="50" height="6" rx="3" fill="#ffffff"/>
+
+  <!-- Middle bar -->
+  <rect x="25" y="47" width="50" height="6" rx="3" fill="#ffffff"/>
+
+  <!-- Bottom bar -->
+  <rect x="25" y="62" width="50" height="6" rx="3" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify- Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuMv_N2gVRdPfb-Tjd0jL9I9ZDD3hSDo9XXA&s"
+        type="image/x-icon">
+        <link rel="stylesheet" media="screen and (max-width: 1110px)" href="phone.css">    
+   
+</head>
+
+<body>
+    <nav>
+        <ul style="gap: 17px;">
+            <a href=""><img src="img.svg" alt="" width="40px"></a>
+            <a href="" class="home"><img src="icon.svg" width="30px" alt=""></a>
+            <button class="hamburger"><img src="hamburger.svg" alt=""></button>
+        </ul>
+
+        <ul>
+            <a href="">Premium</a>
+            <a href="">Support</a>
+            <a href="">Download</a>
+            <p style="display: inline;">|</p>
+            <a href="">Install App</a>
+            <a href="">Sign Up</a>
+            <button>Log In</button>
+
+        </ul>
+    </nav>
+
+    <section class="home">
+        <div class="left">
+            <ul class="menu" style="background-color: black; padding: 12px; display: none;">
+                  <a href="">Premium</a>
+            <a href="">Support</a>
+            <a href="">Download</a>
+            <a href="">Install App</a>
+            <a href="">Sign Up</a>
+            <button style="padding: 10px 18px;">Log In</button>
+               
+
+            </ul>
+            <div class="up">
+                <h3>Your Library</h3>
+                <button>+</button>
+            </div>
+
+            <ul class="sec_ul">
+                <li data-folder="songs" class="libcard">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6000/6000250.png" height="35px" alt="">
+                    <div class="info">
+                       <a href="">Playlist</a>
+                       <a href="">Author</a>
+                        
+                    </div>
+                </li>
+                <li data-folder="new_songs" class="libcard">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6000/6000250.png" height="35px" alt="">
+                    <div class="info">
+                       <a href="">Playlist</a>
+                       <a href="">Author</a>
+                        
+                    </div>
+                </li>
+                
+            </ul>
+
+        
+            <div class="box">
+                <h4>Create your first playlist</h4>
+                <p>Its easy we will help you</p>
+
+                <button>Create playlist</button>
+
+            </div>
+
+            <div class="box">
+                <h4>Let's find some podcasts to follow</h4>
+                <p>We'll keep you updated on new episodes</p>
+
+                <button>Browse podcasts</button>
+
+            </div>
+
+            <div class="cred">
+                <div><a href="">Legal</a><a href="">Saftety & Private Center</a><a href="">Privacy Policy</a><a
+                        href="">Cookies</a></div>
+                <div><a href="">About Ads</a><a href="">Accessibility</a></div>
+                <div><a href="">Cookies</a></div>
+            </div>
+            <div class="down">
+
+            </div>
+        </div>
+        <div class="right">
+            <h3>Trending Songs</h3>
+            <div class="cards">
+                
+                
+
+            </div>
+            <div class="playbar">
+
+                <div class="seekbar">
+                    <div class="rect"></div>
+                </div>
+                 <div class="content">
+                    <span class="sname"></span>
+                    <span class="aname"></span>
+                </div>
+                <div class="playbuttons">
+                    <button id="prev"><img src="prev.svg" alt=""></button>
+                    <button id="play" style="border: none; outline: none;"><img src="play.svg" alt=""></button>
+                    <button id="next"><img src="next.svg" alt=""></button>
+                </div>
+                <div class="sound">
+                    <img src="sound.svg" height="30px" alt="">
+                    <input type="range" name="volume">
+                </div>
+
+               
+            </div>
+        </div>
+
+
+    </section>
+
+
+
+
+ <script src="script.js"></script>
+</body>
+
+
+</html>

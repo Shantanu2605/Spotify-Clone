@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="120" height="120" viewBox="0 0 100 100"
+     role="img" aria-labelledby="title">
+  <title id="title">Next</title>
+
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dx="0" dy="2" />
+      <feGaussianBlur stdDeviation="2" />
+      <feColorMatrix type="matrix"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0.25"/>
+      <feBlend in="SourceGraphic" mode="normal"/>
+    </filter>
+  </defs>
+
+  <circle cx="50" cy="50" r="44" fill="#282a28" filter="url(#shadow)"/>
+
+  <!-- next symbol -->
+  <polygon points="42,30 42,70 65,50" fill="#fff"/>
+  <rect x="64" y="30" width="6" height="40" fill="#fff"/>
+</svg>

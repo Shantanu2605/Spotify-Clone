@@ -1,0 +1,88 @@
+.left{
+   left: -100%;
+   position: absolute;
+   width: 100%;
+   z-index: 2;
+   transition: left 0.4s;
+   height: 100vh;
+}
+.left ul{
+    text-align: center;
+}
+.box button{
+    width: 56%;
+}
+
+.cred a{
+    margin: 5px;
+}
+.cred{
+    width: 100%;
+}
+
+/* .left{
+    overflow-y: auto;
+} */
+
+.sec_ul{
+    overflow-y: unset;
+    height: auto;
+}
+
+nav{
+    justify-content: center;
+}
+
+nav ul:nth-child(2){
+    display: none;
+}
+
+.content{
+    position: relative;
+    width: 100%;
+    
+    text-align: center;
+    padding: 0;
+}
+
+
+
+.right{
+    width: 82vw;
+    padding: 12px;
+}
+.playbuttons{
+    margin: 12px;
+}
+.card{
+    height: fit-content;
+    width: 87%;
+}
+
+.playbar{
+    background-color: #000000cf;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3%;
+}
+
+.box{
+    align-items: center;
+    text-align: center;
+}
+
+.sound{
+    position: relative;
+}
+.image img:nth-child(1) {
+height: 19%;
+width: 19%;
+}
+.image img:nth-child(2) {
+        height: 100%;
+}
+
+.hamburger{
+    display: block;
+}

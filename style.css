@@ -1,0 +1,414 @@
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: SpotifyMixUI, CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, var(--fallback-fonts, sans-serif);
+
+}
+:root{
+    --a:0;
+    --b: 0px;
+}
+
+/* ___ 1. The Container ___ */
+::-webkit-scrollbar {
+    width: 12px;
+    /* Width of vertical scrollbar */
+    height: 12px;
+    /* Height of horizontal scrollbar */
+}
+
+/* ___ 2. The Track (Background) ___ */
+::-webkit-scrollbar-track {
+    background: #1e1e1e;
+    /* Dark background */
+    border-radius: 0;
+    /* REMOVED: Ensures sharp corners */
+}
+
+/* ___ 3. The Thumb (Draggable handle) ___ */
+::-webkit-scrollbar-thumb {
+    background: #444444;
+    /* Dark Grey */
+    border-radius: 0;
+    /* REMOVED: Ensures sharp corners */
+    border: none;
+    /* REMOVED: No borders/gaps */
+}
+
+/* ___ 4. Hover State ___ */
+::-webkit-scrollbar-thumb:hover {
+    background: #666666;
+    /* Lighter grey on hover */
+}
+
+/* ___ 5. Hiding the Arrows/Buttons ___ */
+/* This explicitly hides the top/bottom arrows */
+::-webkit-scrollbar-button {
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+/* ___ 6. Corner (Intersection of vertical/horizontal) ___ */
+::-webkit-scrollbar-corner {
+    background: #1e1e1e;
+    /* Matches the track background */
+}
+
+
+body {
+    background-color: black;
+    color: white;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul a, .left ul a {
+    text-decoration: none;
+    color: rgb(170, 170, 170);
+    font-size: 16px;
+    margin: 5px;
+    padding: 7px;
+    font-weight: 600;
+    text-wrap-mode: nowrap;
+}
+
+nav ul a:hover {
+    font-size: 16.5px;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+}
+
+nav ul button, .left ul button {
+    font-weight: 700;
+    padding: 15px 28px;
+    font-size: 14px;
+    border-radius: 25px;
+}
+
+
+.sound{
+    background: transparent;
+    position: absolute;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    height: 100%;
+    right: 0;
+}
+.sound img{
+    cursor: pointer;
+}
+
+.sound input{
+    cursor: pointer;
+    accent-color: orange;
+}
+nav ul button:hover {
+    padding: 15px 30px;
+    font-size: 15px;
+}
+
+.left ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.left ul{
+    width: 85%;
+}
+
+.left ul li:hover{
+    background-color: rgb(29, 29, 29);
+}
+
+nav ul img {
+    filter: invert(1);
+    display: inline;
+}
+
+nav .home {
+    background-color: rgb(38, 36, 36);
+    border-radius: 100%;
+    padding: 8px;
+}
+
+nav .home:hover {
+    background-color: rgb(58, 56, 56);
+}
+.hamburger{
+    background: transparent;
+    display: none;
+}
+
+.hamburger img{
+    filter: none;
+}
+.home {
+    display: flex;
+    align-items: normal;
+}
+
+.left {
+    background-color: rgb(15 15 15);
+    width: 25vw;
+    height: 80vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    overflow-y: auto;
+
+}
+
+.sec_ul{
+    height: 25vh; overflow-y: auto;
+}
+
+.right {
+    background-color: rgb(15 15 15);
+    width: 70vw;
+    height: 80vh;
+    padding: 28px;
+    margin: 0 auto;
+    position: relative;
+
+
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 15%;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+    height: 60%;
+}
+
+.card:hover {
+    background-color: #1f1f1f;
+    --a:1;
+    --b:10px;
+}
+
+.author {
+    color: #a2a1a1;
+}
+
+.cards {
+    width: 100%;
+    display: flex;
+    gap: 23px;
+    height: 70vh;
+    flex-wrap: wrap;
+
+    overflow-y: auto;
+}
+
+.playbar {
+    position: absolute;
+    bottom: 0;
+    background-color: #282a28;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+
+}
+.seekbar{
+    position: absolute;
+    height: 3px;
+    width: 100%;
+    bottom: 0;
+    background-color: white;
+    margin: 3px;
+    cursor: pointer;
+}
+
+.content{
+    position: absolute;
+    left: 0;
+    display: flex;
+    text-transform: capitalize;
+    flex-direction: column;
+    padding: 3px 10px;
+}
+
+.content *{
+    font-family: "Ubuntu", sans-serif;
+}
+
+.rect {
+    height: 13px;
+    background-color: white;
+    width: 13px;
+    position: relative;
+    bottom: 4px;
+    border-radius: 100%;
+    transition: left 0.3s;
+}
+.playbuttons button img {
+    width: 48px;
+    height: 48px;
+    display: block;
+
+    border-radius: 50%;
+}
+
+.playbuttons button {
+    background: transparent;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.playbuttons button:hover img {
+    filter: brightness(0.95) saturate(1.1);
+    transform: scale(1.05);
+}
+
+.right h3 {
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.right .title {
+    font-size: 20px;
+}
+
+.up {
+    display: flex;
+    width: 90%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+
+
+.image img:nth-child(1) {
+    border-radius: 100%;
+    height: 36px;
+    width: 44px;
+    position: absolute;
+    bottom: var(--b);
+    right: 0;
+    opacity: var(--a);
+    transition: all 0.2s ease-in-out;
+
+}
+
+
+
+
+.image img:nth-child(2) {
+    width: 100%;
+}
+
+.image {
+    position: relative;
+}
+
+.up button {
+    background: transparent;
+    font-size: 35px;
+    font-weight: 100;
+    border: none;
+    padding: 20px;
+    border-radius: 111%;
+    color: white;
+    height: 30px;
+    width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a9a9a9;
+}
+
+.up button:hover {
+    background-color: rgb(47, 47, 47);
+    color: white;
+}
+
+
+.box {
+    background-color: rgb(38, 36, 36);
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 15px;
+    border-radius: 8px;
+
+}
+
+.box p {
+    color: rgb(205, 205, 205);
+
+}
+
+.box h4 {
+    font-weight: 800;
+}
+
+.box button {
+    font-family: "Science Gothic", sans-serif;
+    width: 45%;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 7px 5px;
+}
+
+
+
+.box button:hover {
+    font-size: 15px;
+    width: 46%;
+    background-color: rgb(239, 234, 234);
+}
+
+.cred div:nth-child(1) {
+    width: 100%;
+}
+
+.cred div:nth-child(2) {
+    width: 50%;
+}
+
+.cred div:nth-child(3) {
+    width: 25%;
+}
+
+.cred {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.cred a {
+    color: rgb(170, 170, 170);
+    text-decoration: none;
+    font-size: 12px;
+    margin: 6px;
+}

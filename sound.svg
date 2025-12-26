@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="48" height="48" viewBox="0 0 100 100"
+     role="img" aria-labelledby="title">
+  <title id="title">Sound</title>
+
+  <!-- Speaker body -->
+  <polygon points="20,40 35,40 55,25 55,75 35,60 20,60"
+           fill="#ffffff"/>
+
+  <!-- Sound wave 1 -->
+  <path d="M62 38
+           Q70 50 62 62"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="5"
+        stroke-linecap="round"/>
+
+  <!-- Sound wave 2 -->
+  <path d="M70 30
+           Q82 50 70 70"
+        fill="none"
+        stroke="#ffffff"
+        stroke-width="5"
+        stroke-linecap="round"/>
+</svg>
